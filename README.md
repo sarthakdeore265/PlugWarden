@@ -128,4 +128,4 @@ with a different scope (policy engine + spoof detection + file auditing + tamper
 For defensive security, education and lab use. Test enforcement only on machines you own and can recover.
 
 ## License
-MIT - see [LICENSE](LICENSE). Author: [Your Name]
+MIT - see [LICENSE](LICENSE). Author: [Sarthak Deore]
